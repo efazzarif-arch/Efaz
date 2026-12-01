@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Profile | Rajshahi Cantonment Public School and College</title>
     <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com<img width="300" height="400" alt="940894642_1830389284666070_746840275885042020_n" src="https://github.com/user-attachments/assets/bdfd3557-ffd7-4ca4-a75c-e4ed2837c223" />
+    <script src="https://cdn.tailwindcss.com<img width="400" height="400" alt="940894642_1830389284666070_746840275885042020_n" src="https://github.com/user-attachments/assets/bdfd3557-ffd7-4ca4-a75c-e4ed2837c223" />
 "></script>
     <!-- Google Fonts: Inter & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
